@@ -1,0 +1,53 @@
+
+.card-Conteiner{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+   
+} 
+.card{
+    
+    width: 310px;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+   
+    
+
+} 
+
+.card:hover{
+    
+    width: 310px;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    background-color: black;
+   
+    
+
+} 
+
+#img{
+    width:80%;
+    margin:0;
+    padding: 10px;
+
+
+}
+
+.card_texto{
+  text-decoration:none;
+  color: black;
+   
+}
+
+.card_texto:hover{
+  text-decoration:none;
+  color: white;
+   
+}

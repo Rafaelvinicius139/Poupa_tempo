@@ -1,0 +1,49 @@
+
+* {
+    margin: 0;
+
+  
+    
+}
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+  
+
+#topo{
+    width: 100%;
+    color: white;
+    display: flex;
+    padding:20px;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    background: #030214;
+    background: linear-gradient(90deg,rgba(3, 2, 20, 1) 36%, rgba(0, 0, 0, 1) 98%);
+
+}
+
+.menu{
+    padding: 10px;
+    margin-right: 10px;
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+.menu:hover{
+    padding: 10px;
+    margin-right: 10px;
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    border-bottom: #ed1c24 3px solid;
+    transition: 0.3s ease-in-out;
+}
+
+#Logos{
+    padding:10px;
+    border-bottom: #ed1c24 3px solid;
+   
+}
+
+
+

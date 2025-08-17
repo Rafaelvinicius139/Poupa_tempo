@@ -1,0 +1,17 @@
+
+
+#Corpo{
+    width:85%;
+  
+    margin: auto;
+    text-align: center;
+
+}
+h1{
+    padding: 10px;
+}
+
+.cards-container{
+    width: 100%;
+    background-color:blue;
+}
